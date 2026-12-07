@@ -7,6 +7,14 @@
 
 [Castellano](#castellano) · [English](#english) · [Releases](https://github.com/Dyshana/DNS-Cloudflare-Manager/releases) · [Historial / Changelog](CHANGELOG.md)
 
+## Descarga / Download
+
+[**Descargar v3.1 Beta / Download v3.1 Beta (ZIP)**](https://github.com/Dyshana/DNS-Cloudflare-Manager/releases/download/v3.1.0-beta/DNS_Cloudflare_Manager_3.1_con_manuales_ES_EN.zip) · [Release notes](https://github.com/Dyshana/DNS-Cloudflare-Manager/releases/tag/v3.1.0-beta)
+
+Windows 11 x64 · 1.20 MB · Portable · ES/EN PDF manuals
+
+SHA-256 (GitHub asset): `b178d4ba55259c839b5507e1f5a77bce4a6f6e4800bb31440148c2379ab853d3`
+
 ## Castellano
 
 Aplicación portable para gestionar las DNS de Windows 11 de 64 bits, con interfaz gráfica en castellano.
@@ -30,7 +38,7 @@ Aplicación portable para gestionar las DNS de Windows 11 de 64 bits, con interf
 
 ### Instalación y uso
 
-El paquete de distribución v3.1 está preparado, pero su carga a GitHub está pendiente. Cuando esté disponible en Releases:
+El paquete de distribución v3.1 Beta está disponible en el enlace de descarga anterior.
 
 1. Descarga y extrae el ZIP completo.
 2. Abre `DNS_Cloudflare_Manager_3.1.exe`.
@@ -61,7 +69,7 @@ A portable graphical DNS manager for 64-bit Windows 11. The current UI is in Spa
 
 ### Getting started
 
-The v3.1 distribution package is prepared, but its GitHub upload is still pending. Once available in Releases:
+The v3.1 Beta distribution package is available using the download link above.
 
 1. Download and fully extract the ZIP.
 2. Launch `DNS_Cloudflare_Manager_3.1.exe`.
